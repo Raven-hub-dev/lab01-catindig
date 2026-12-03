@@ -1,0 +1,1 @@
+print("Hello, My name is Raven Jeanne from section S2, and my goal for the course is to learn more about programming and improve my coding skills.")
